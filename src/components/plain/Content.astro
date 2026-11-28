@@ -17,7 +17,7 @@ interface Props {
 const { section } = Astro.props;
 const short = (href: string) => href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const live = Boolean(inquiry.web3formsKey);
-const statusLabel = { active: 'In progress', complete: 'Complete', paused: 'Paused' } as const;
+const statusLabel = { active: 'In progress', complete: 'Complete', paused: 'Paused', deprecated: 'Deprecated' } as const;
 ---
 
 {
