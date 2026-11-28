@@ -63,6 +63,7 @@ import { withBase } from '@/utils';
               {c.name}
               {c.issuer && `, ${c.issuer}`}
               {c.year && <span class="dim"> ({c.year})</span>}
+              {c.inProgress && <span class="dim"> (in progress)</span>}
             </li>
           ))}
         </ul>

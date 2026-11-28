@@ -77,7 +77,7 @@ import { skills } from '@/data/skills';
                 {c.url ? <a href={c.url}>{c.name}</a> : c.name}
                 {c.issuer && <span class="org">, {c.issuer}</span>}
               </span>
-              {c.year && <span class="dates">{c.year}</span>}
+              {(c.inProgress || c.year) && <span class="dates">{c.inProgress ? 'In progress' : c.year}</span>}
             </li>
           ))}
         </ul>

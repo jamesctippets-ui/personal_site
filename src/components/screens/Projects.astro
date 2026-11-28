@@ -5,7 +5,7 @@ import { projects } from '@/data/projects';
 const sorted = [...projects].sort(
   (a, b) => Number(b.featured ?? false) - Number(a.featured ?? false),
 );
-const statusLabel = { active: 'IN PROGRESS', complete: 'COMPLETE', paused: 'PAUSED' };
+const statusLabel = { active: 'IN PROGRESS', complete: 'COMPLETE', paused: 'PAUSED', deprecated: 'DEPRECATED' };
 ---
 
 <p class="dim">Directory of C:\JAMES\PROJECTS — {projects.length} item(s)</p>

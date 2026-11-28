@@ -24,6 +24,8 @@ export interface Certification {
   issuer?: string;
   year?: string;
   url?: string;
+  /** Still studying for it. Shown with an "in progress" note and left out of "Certified" lists. */
+  inProgress?: boolean;
 }
 
 export interface Resume {
@@ -35,17 +37,20 @@ export interface Resume {
 
 export const resume: Resume = {
   summary:
-    'IT professional with hands-on expertise in Microsoft 365 administration, endpoint security and enterprise firewall management. Experienced supporting healthcare organizations in HIPAA-compliant environments, with a focus on permanent solutions over temporary fixes. Recognized for service quality with 250+ positive feedback ratings across 2,500+ resolved tickets, and comfortable contributing to infrastructure migrations and explaining technical issues clearly to end users and stakeholders.',
+    'IT professional with five years of progressive experience supporting healthcare organizations in HIPAA-regulated environments, spanning Microsoft 365 and Entra ID administration, on-premises Active Directory, firewall and endpoint security, and high-volume service desk operations. Delivered 2,500+ ticket resolutions for enterprise clients, supported identity and data migration projects, and currently a top performer on an 11-person service desk team, closing 14% of all tickets. Combines hands-on technical depth with clear communication, rigorous documentation, and a commitment to permanent fixes over workarounds.',
   experience: [
     {
-      title: 'Service Desk Analyst II',
+      title: 'Service Desk Analyst',
       organization: 'Valley Health',
       location: 'Winchester, VA',
       start: 'Sep 2026',
       end: 'Present',
       highlights: [
-        'Triage incoming tickets and calls for the hospital\'s Information Services department, resolving issues at first contact where possible.',
-        'Route escalations to the right IS teams with clear documentation so clinical and business staff get back to work quickly.',
+        'Top performer on a team of 11: account for 14% of all ticket closures, with first-call resolution averaging just under 3 minutes across 20–30 calls per day.',
+        'Triage calls, email and ServiceNow tickets from internal users, remediating immediate issues within a 15-minute target across Citrix, Epic, Workday (employment verification) and on-premises Active Directory.',
+        'Escalate complex issues to the appropriate specialist queue (150+ across the organization) with detailed documentation and interim workarounds that preserve clinical continuity.',
+        'Coordinate with third-party vendors to maintain secure access to internal systems, protecting patient medical information in a security-first, HIPAA-regulated environment.',
+        'Support patients through the MyChart help line, restoring account access and guiding portal use.',
       ],
     },
     {
@@ -65,15 +70,10 @@ export const resume: Resume = {
       start: 'Jan 2025',
       end: 'Sep 2026',
       highlights: [
-        'Resolved 2,500+ tickets for enterprise healthcare clients (500+ users) at a 10–15 ticket daily pace, earning 250+ positive feedback ratings for service quality.',
-        'Administered Microsoft 365 (Exchange Online, Entra ID, Intune, SharePoint, Teams, Defender) across multiple medical organizations under strict HIPAA compliance.',
-        'Used PowerShell to manage mailbox permissions, calendar access and bulk M365 configuration changes, reducing manual admin work on recurring tasks.',
-        'Configured and troubleshot FortiGate firewalls, including VPN tunnels, client- and firewall-level policies, and secure provisioning for remote healthcare staff.',
-        'Managed the endpoint security stack (CrowdStrike EDR, BitLocker, Intune MDM), resolving authentication failures, policy conflicts and compliance gaps.',
-        'Supported an AD-to-Entra ID user migration and a SharePoint data migration, verifying identity and file integrity and resolving post-migration access issues.',
-        'Led device decommissioning for a client shutdown: secure data transfers, full wipes and documented asset disposition per compliance requirements.',
-        'Deployed Group Policy for browser defaults, security baselines and software enforcement; used Datto RMM and ScreenConnect for monitoring and patching.',
-        'Wrote SOPs and troubleshooting guides, and onboarded and mentored new technicians and interns.',
+        'Resolved 2,500+ tickets for enterprise healthcare clients (500+ users), earning 250+ dedicated positive feedback ratings.',
+        'Administered Microsoft 365 (Exchange Online, Entra ID, Intune, SharePoint, Teams, Defender) across multiple medical organizations; automated mailbox, permission and bulk configuration changes with PowerShell.',
+        'Configured and supported FortiGate firewalls and VPNs; managed CrowdStrike EDR, BitLocker and Intune MDM endpoint security.',
+        'Supported AD-to-Entra ID and SharePoint migrations and led secure device decommissioning for a client shutdown; authored SOPs and mentored new technicians.',
       ],
     },
     {
@@ -82,8 +82,7 @@ export const resume: Resume = {
       start: 'Dec 2023',
       end: 'Dec 2024',
       highlights: [
-        'Delivered remote support for 400+ retail locations via ServiceNow and led technical execution of the Kum & Go rebranding rollout across distributed sites.',
-        'Administered MySQL databases across all locations and managed back-office systems, POS terminals and fuel dispensing equipment.',
+        'Supported 400+ retail locations via ServiceNow; led technical execution of the Kum & Go rebrand and administered MySQL, POS and back-office systems.',
       ],
     },
     {
@@ -91,30 +90,22 @@ export const resume: Resume = {
       organization: 'Intermountain Healthcare',
       start: 'Aug 2023',
       end: 'Dec 2023',
-      highlights: [
-        'Provided on-site support for hospital staff and assisted with data center hardware maintenance, including PSU blade installation and preventive upkeep.',
-        'Conducted inventory audits and enforced HIPAA compliance standards across critical healthcare IT infrastructure.',
-      ],
+      highlights: ['Provided on-site hospital IT and data center hardware support; conducted HIPAA-aligned inventory audits.'],
     },
     {
       title: 'Lead Electronics / IT Technician',
       organization: 'Fixit Mobile Bad Apple',
       start: 'Aug 2021',
       end: 'Aug 2023',
-      highlights: [
-        'Supervised hardware diagnostics, mobile device repair and software troubleshooting, managing team workflow and client communication in a high-volume repair shop.',
-      ],
+      highlights: ['Supervised repair operations, team workflow and client communication in a high-volume environment.'],
     },
   ],
-  education: [
-    {
-      credential: 'Coursework toward A.S., University Studies',
-      institution: 'Utah Valley University',
-      year: '2019',
-    },
-  ],
+  education: [],
   certifications: [
-    { name: 'CompTIA A+' },
     { name: 'Microsoft Azure Fundamentals (AZ-900)' },
+    { name: 'CompTIA Network+' },
+    { name: 'CompTIA A+' },
+    { name: 'Microsoft 365 Certified: AI Services Administrator Associate (AB-650)', inProgress: true },
+    { name: 'Claude Certified Associate – Foundations (CCAO-F)', inProgress: true },
   ],
 };
