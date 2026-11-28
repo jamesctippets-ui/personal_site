@@ -32,13 +32,13 @@ export interface Profile {
 
 export const profile: Profile = {
   name: 'James Tippets',
-  title: 'Service Desk Analyst II',
-  location: 'Winchester, Virginia',
+  title: 'Microsoft 365, Identity & Infrastructure Support',
+  location: 'Middletown, Virginia',
   tagline:
-    'Healthcare IT support specialist working across Microsoft 365, endpoint security and networking, and building software with AI on the side.',
+    'Healthcare IT professional working across Microsoft 365, Entra ID, Active Directory, firewalls and endpoint security, and building software with AI on the side.',
   about: [
-    "I'm a Service Desk Analyst II at Valley Health in Winchester, Virginia. Before that I resolved 2,500+ tickets for healthcare clients at Miles IT, administering Microsoft 365, Entra ID, Intune and FortiGate firewalls in HIPAA-regulated environments.",
-    "I care about fixing the root cause instead of applying a band-aid, and about explaining technical problems clearly. In my free time I'm the IT consultant for the Fort Mill History Museum, and I build things with Claude: a certification study app, a personal AI assistant, and a couple of games.",
+    "I have five years of IT experience supporting healthcare organizations. I'm a Service Desk Analyst at Valley Health in Winchester, Virginia, where I'm a top performer on an 11-person team and close 14% of all tickets. Before that I resolved 2,500+ tickets for healthcare clients at Miles IT, administering Microsoft 365, Entra ID, Intune and FortiGate firewalls in HIPAA-regulated environments.",
+    "I care about fixing the root cause instead of applying a band-aid, and about explaining technical problems clearly. In my free time I'm the IT consultant for the Fort Mill History Museum, and I build things with Claude: a certification study app, a personal AI assistant, a couple of games, and a security-focused home lab.",
     "I'm open to IT consulting inquiries, with a focus on hardware and repair, Microsoft 365 management, and AI consulting.",
   ],
   email: 'James.C.Tippets@gmail.com',

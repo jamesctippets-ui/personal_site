@@ -43,9 +43,9 @@ export const projects: Project[] = [
   {
     name: 'PawCards',
     summary:
-      'A pet card-collecting app with card rarities, merging, a marketplace with bidding, achievements and coins, profiles, following and notifications.',
+      'A full-stack digital trading card game for pets, with card rarities, merging, a marketplace with bidding, achievements and coins, profiles, following and notifications. Modular JavaScript front end on Firebase Hosting and a Supabase (PostgreSQL) back end, with separate dev and prod environments and deploy scripts.',
     status: 'active',
-    tags: ['App design', 'Claude'],
+    tags: ['JavaScript', 'Supabase', 'PostgreSQL', 'Firebase'],
   },
   {
     name: 'JamesOS (this site)',

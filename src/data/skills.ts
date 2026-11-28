@@ -8,22 +8,21 @@ export interface SkillGroup {
 export const skills: SkillGroup[] = [
   {
     category: 'Cloud & Identity',
-    items: ['Microsoft 365', 'Exchange Online', 'Entra ID (Azure AD)', 'Intune MDM', 'SharePoint', 'Teams', 'Defender'],
+    items: ['Microsoft 365', 'Entra ID', 'Exchange Online', 'Intune', 'SharePoint', 'Teams', 'Defender', 'On-prem Active Directory', 'Group Policy'],
   },
   {
     category: 'Security & Network',
-    items: ['FortiGate Firewalls', 'VPN', 'CrowdStrike EDR', 'BitLocker', 'UniFi', 'Cisco Meraki', 'TCP/IP'],
-  },
-  { category: 'Remote & ITSM', items: ['Datto RMM', 'ScreenConnect', 'ServiceNow'] },
-  {
-    category: 'Sysadmin',
-    items: ['Active Directory', 'Group Policy', 'Patch Management', 'Windows Server/Desktop', 'Linux', 'macOS'],
+    items: ['FortiGate', 'VPN', 'CrowdStrike EDR', 'BitLocker', 'OPNsense', 'Wazuh', 'WireGuard', 'UniFi', 'Meraki', 'TCP/IP'],
   },
   {
-    category: 'Scripting & Dev',
-    items: ['PowerShell', 'Python', 'SQL', 'HTML/CSS', 'JavaScript', 'React', 'REST APIs', 'Supabase', 'Firebase'],
+    category: 'Platforms & ITSM',
+    items: ['ServiceNow', 'Citrix', 'Workday', 'Datto RMM', 'ScreenConnect', 'Proxmox', 'Windows Server', 'Linux', 'macOS'],
   },
-  { category: 'Healthcare Apps', items: ['Epic', 'Athena', 'Citrix'] },
+  { category: 'Healthcare Systems', items: ['Epic (incl. MyChart)', 'Athena'] },
+  {
+    category: 'Automation & Dev',
+    items: ['PowerShell', 'Python', 'SQL', 'JavaScript', 'React', 'Supabase (PostgreSQL)', 'Firebase', 'REST APIs', 'Git'],
+  },
   {
     category: 'Hardware',
     items: ['PC/Mobile Repair', 'Diagnostics', 'Data Center Components', 'Device Imaging & Decommission'],

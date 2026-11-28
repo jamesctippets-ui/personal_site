@@ -9,6 +9,16 @@ export interface LabItem {
 
 export const homelab: LabItem[] = [
   {
+    name: 'Security-focused home lab (in progress)',
+    summary:
+      'Proxmox virtualization host for practicing network segmentation and security monitoring.',
+    details: [
+      'OPNsense firewall and WireGuard VPN segment the lab network and handle remote access.',
+      'Wazuh SIEM collects and alerts on logs from the lab machines; TrueNAS provides storage.',
+    ],
+    tags: ['Proxmox', 'OPNsense', 'Wazuh', 'TrueNAS', 'WireGuard'],
+  },
+  {
     name: 'MCP server for a personal AI assistant',
     summary:
       'Self-built Model Context Protocol server that gives Claude secure access to my notes, reminders, calendar and scheduled tasks.',
