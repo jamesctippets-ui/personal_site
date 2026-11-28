@@ -46,7 +46,7 @@ export const profile: Profile = {
     { label: 'GitHub', href: 'https://github.com/jamesctippets-ui' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/james-tippets-5075442bb/' },
   ],
-  resumePdf: '',
+  resumePdf: 'James_Tippets_Resume.pdf',
   consulting: {
     open: true,
     blurb:
