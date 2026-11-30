@@ -208,6 +208,9 @@ const statusLabel = { active: 'In progress', complete: 'Complete', paused: 'Paus
           <li>{f}</li>
         ))}
       </ul>
+      {profile.consulting.terms.length > 0 && (
+        <p class="pc-terms">{profile.consulting.terms.join(' ')}</p>
+      )}
       <form
         class="pc-form"
         data-inquiry
