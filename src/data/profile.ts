@@ -27,6 +27,8 @@ export interface Profile {
     open: boolean;
     blurb: string;
     focus: string[];
+    /** How pricing and replies work, one short line each. Empty hides it. */
+    terms: string[];
   };
 }
 
@@ -55,6 +57,10 @@ export const profile: Profile = {
       'Hardware & repair: diagnostics, upgrades, data recovery and device setup',
       'Microsoft 365 management: Exchange, Teams, SharePoint, Intune and licensing',
       'AI consulting: practical Claude/AI workflows, automation and assistants',
+    ],
+    terms: [
+      'Start with a free 15-minute call. You get a fixed quote before any work begins.',
+      'I reply to inquiries within two business days.',
     ],
   },
 };

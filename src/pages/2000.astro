@@ -526,6 +526,18 @@ import { withBase } from '@/utils';
   .y2k .pc-field textarea {
     resize: vertical;
   }
+  /* Let fields shrink to their grid column on narrow screens instead of
+     spilling past the form's edge. */
+  .y2k .pc-field {
+    min-width: 0;
+  }
+  .y2k .pc-field input,
+  .y2k .pc-field select,
+  .y2k .pc-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+  }
   .y2k .pc-trap {
     position: absolute;
     left: -9999px;

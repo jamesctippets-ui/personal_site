@@ -585,6 +585,18 @@ const tint: Record<string, string> = {
   .orchard .pc-field textarea {
     resize: vertical;
   }
+  /* Let fields shrink to their grid column on narrow screens instead of
+     spilling past the form's edge. */
+  .orchard .pc-field {
+    min-width: 0;
+  }
+  .orchard .pc-field input,
+  .orchard .pc-field select,
+  .orchard .pc-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+  }
   .orchard .pc-trap {
     position: absolute;
     left: -9999px;

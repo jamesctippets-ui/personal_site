@@ -14,13 +14,21 @@ const live = Boolean(inquiry.web3formsKey);
   <p class="bright">Priority areas:</p>
   <ol>
     {
-      profile.consulting.focus.map((f, i) => (
-        <li>
-          <span class="dim">{i + 1}.</span> {f}
-        </li>
+      profile.consulting.focus.map((f) => (
+        <li>{f}</li>
       ))
     }
   </ol>
+  {
+    profile.consulting.terms.length > 0 && (
+      <>
+        <p class="bright terms-head">How it works:</p>
+        {profile.consulting.terms.map((t) => (
+          <p class="term">{t}</p>
+        ))}
+      </>
+    )
+  }
   <p class="dim recent">
     Recent work: <a class="cmd-link" href="#museum" data-cmd="museum">Fort Mill History Museum</a>
   </p>
@@ -75,14 +83,21 @@ const live = Boolean(inquiry.web3formsKey);
   .blurb {
     margin: 0.5em 0;
   }
+  /* Native list numbers (not typed-in spans), so reader mode, screen readers
+     and copy-paste see each number once. */
   ol {
-    list-style: none;
-    padding: 0;
+    list-style: decimal outside;
+    padding: 0 0 0 1.6em;
     margin: 0.2em 0 0;
   }
-  li {
-    padding-left: 1.6em;
-    text-indent: -1.6em;
+  li::marker {
+    color: var(--dim);
+  }
+  .terms-head {
+    margin: 0.6em 0 0;
+  }
+  .term {
+    margin: 0;
   }
   .recent {
     margin-top: 0.6em;
