@@ -476,6 +476,18 @@ const contactTarget = profile.consulting.open ? 'consulting' : 'contact';
   .modern .pc-field textarea {
     resize: vertical;
   }
+  /* Let fields shrink to their grid column on narrow screens instead of
+     spilling past the form's edge. */
+  .modern .pc-field {
+    min-width: 0;
+  }
+  .modern .pc-field input,
+  .modern .pc-field select,
+  .modern .pc-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+  }
   .modern .pc-field :focus {
     outline: 2px solid var(--accent);
     outline-offset: 1px;
