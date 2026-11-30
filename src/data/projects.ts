@@ -29,9 +29,8 @@ export const projects: Project[] = [
     name: 'Personal AI Assistant',
     summary:
       'A personal assistant built on Claude and the Model Context Protocol. A custom MCP server connects Claude to Apple Notes, Reminders and Calendar through a Cloudflare relay, and runs daily briefings, a research queue, meal and chore planning, and scheduled tasks.',
-    status: 'active',
+    status: 'deprecated',
     tags: ['MCP', 'Claude', 'Cloudflare', 'Automation'],
-    featured: true,
   },
   {
     name: 'Cryptid Keepers',
